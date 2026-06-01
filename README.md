@@ -44,7 +44,9 @@ Using Adobe Illustrator, I drew unique branding banners for my three classes.
 
 After running the class for many summers, I've seen a lot of talented students develop and create technical and eye-catching projects over the course of my class. I knew I wanted to have some of their creations in my advertisement, so I combed through all the previous lesson files, which I had saved to find the best of the best.
 
-I additionally wrote and iterated through a small script that I could begin the video with to grab the viewer's attention, describe my credentials, and invite them to join the class before cutting to a montage. Lastly, I created compositing assets for the Minecraft content that would appear in the video.
+**This promotional video would be targeted towards the potential parents and students of the course, and I would run it on YouTube as a paid advertisement.**
+
+I wrote and iterated through a small script that I could begin the video with to grab the viewer's attention, describe my credentials, and invite them to join the class before cutting to a montage. Lastly, I created compositing assets for the Minecraft content that would appear in the video.
 
 <br clear="right"/>
 
